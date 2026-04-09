@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">MediCare</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="book.html">Book</a>
+  </nav>
+</header>
+
+
+
+<!-- FORM -->
+<section class="form-section full-page-form">
+  <div class="box box-form">
+    <h2>Book an Appointment</h2>
+    <form class="form" onsubmit="return submitForm()">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+
+      <select required>
+        <option>Select Department</option>
+        <option>General Medicine</option>
+        <option>Cardiology</option>
+        <option>Pediatrics</option>
+        <option>Dermatology</option>
+      </select>
+
+      <input type="date" required>
+
+      <textarea placeholder="Describe your issue"></textarea>
+
+      <button type="submit" class="btn">Submit Appointment</button>
+    </form>
+    <p id="msg" class="success">Appointment Request Sent!</p>
+  </div>
+</section>
+
+<script>
+function submitForm(){
+  document.getElementById("msg").style.display = "block";
+  return false;
+}
+</script>
+
+<footer>
+  <p>© 2026 MediCare Clinic</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.body.classList.add("fade-in");
+});
+
+const links = document.querySelectorAll("a");
+
+links.forEach(link => {
+  link.addEventListener("click", function(e) {
+    if (this.href && this.href.includes(".html")) {
+      e.preventDefault();
+      document.body.classList.remove("fade-in");
+      document.body.classList.add("fade-out");
+
+      setTimeout(() => {
+        window.location = this.href;
+      }, 400);
+    }
+  });
+});
+</script>
+
+</body>
+</html>

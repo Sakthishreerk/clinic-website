@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About MediCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">MediCare</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="book.html">Book</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>About MediCare</h1>
+    <p>Committed to Excellence in Healthcare</p>
+  </div>
+</section>
+
+<!-- ABOUT GRID -->
+<section class="about-container fade-up">
+  <div class="box">
+    <div class="icon" style="font-size: 40px; margin-bottom: 15px;">🎯</div>
+    <h2>Mission</h2>
+    <p>
+      Delivering high-quality healthcare services with compassion and affordability.
+    </p>
+    <ul>
+      <li>Patient-first continuous support</li>
+      <li>Accessible and affordable treatments</li>
+      <li>Commitment to long-term health</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <div class="icon" style="font-size: 40px; margin-bottom: 15px;">👁️</div>
+    <h2>Vision</h2>
+    <p>
+      To become the most trusted healthcare provider in the region.
+    </p>
+    <ul>
+      <li>Pioneering medical innovations</li>
+      <li>Reaching underserved communities</li>
+      <li>Setting new standards in care</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <div class="icon" style="font-size: 40px; margin-bottom: 15px;">📈</div>
+    <h2>Our Growth Story</h2>
+    <p>
+      With continuous innovation and patient trust, we have expanded our services,
+      infrastructure, and medical expertise.
+    </p>
+    <ul>
+      <li>Started as a small clinic in 2005</li>
+      <li>Expanded to multi-specialty care</li>
+      <li>Over 15,000 satisfied patients</li>
+    </ul>
+  </div>
+</section>
+
+<div style="text-align: center; padding: 10px;">
+  <hr style="width: 50%; margin: auto; border: 1px solid #ddd;">
+</div>
+
+<!-- EXTRA CONTENT -->
+<section class="about-container fade-up">
+
+  <div class="box">
+    <div class="icon" style="font-size: 40px; margin-bottom: 15px;">🤝</div>
+    <h2>Why Patients Trust Us</h2>
+    <p>
+      We maintain transparency, hygiene, and personalized care for each patient.
+    </p>
+    <ul>
+      <li>100% transparent billing</li>
+      <li>Strict hygiene protocols</li>
+      <li>Personalized doctor relationships</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <div class="icon" style="font-size: 40px; margin-bottom: 15px;">💻</div>
+    <h2>Technology Usage</h2>
+    <p>
+      Our clinic uses modern tools and digital systems for better diagnosis.
+    </p>
+    <ul>
+      <li>State-of-the-art MRI and CT scanners</li>
+      <li>Digital health record management</li>
+      <li>AI-assisted diagnostic tools</li>
+    </ul>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 MediCare Clinic</p>
+</footer>
+
+<!-- PAGE TRANSITION SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.body.classList.add("fade-in");
+});
+
+document.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", function(e) {
+    if (this.href.includes(".html")) {
+      e.preventDefault();
+      document.body.classList.remove("fade-in");
+      document.body.classList.add("fade-out");
+      setTimeout(() => window.location = this.href, 400);
+    }
+  });
+});
+</script>
+
+</body>
+</html>
